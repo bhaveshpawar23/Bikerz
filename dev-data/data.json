@@ -1,0 +1,62 @@
+[
+  {
+    "id": 0,
+    "productName": "Royal Enfield Classic 350",
+    "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQzdFLf_NV12NpkEtVi3S3CJfmexizU6br7KzrW7lJDpflqGeh1R0zSgCcjLVUcvUCAIwmiv86RN1YjcSRAV8tlCRk0puinjBe6Qt-aYnPb&s=10",
+    "from": "Royal Enfield - India",
+    "specs": "350cc Engine, Retro Design",
+    "quantity": "1 Unit",
+    "price": "1599.99",
+    "description": "The Royal Enfield Classic 350 is a legendary motorcycle that combines vintage aesthetics with modern engineering. With its iconic retro design and reliable 350cc single-cylinder engine, this bike delivers smooth performance for both city commuting and long highway cruises. The comfortable seat and upright riding position make it ideal for extended journeys. Features include a robust frame, reliable braking system, and excellent fuel efficiency. Perfect for riders who appreciate timeless style and dependable performance."
+  },
+  {
+    "id": 1,
+    "productName": "Hayabusa GSX1300R",
+    "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTIbFtw5S9PFtQnzsJ_7RdtQyqGT2qHffKXGvZYZJF79PlAv3uxY6QKjcR7OC5qHwyf9Oi5J5-TwX02tXbyIdHKhdge6cInrn_UWZsj5TIybA&s=10",
+    "from": "Suzuki - Japan",
+    "specs": "1340cc Engine, Turbo Performance",
+    "quantity": "1 Unit",
+    "price": "14999.99",
+    "description": "Experience raw power with the legendary Hayabusa GSX1300R, one of the fastest production motorcycles in the world. The powerful 1340cc engine delivers breathtaking acceleration and exceptional top-end performance. Advanced aerodynamics, precision engineering, and cutting-edge technology make this a dream machine for speed enthusiasts. With its aggressive styling, advanced suspension, and powerful braking system, the Hayabusa offers unmatched thrills and reliability. Built for riders who demand the absolute best in speed and performance."
+  },
+  {
+    "id": 2,
+    "productName": "KTM 390 Duke",
+    "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSj1WQ_Ci-kc9j7RWcNuuCvgKvPCafpnf7K9A&s",
+    "from": "KTM - Austria",
+    "specs": "373cc Engine, Light & Agile",
+    "quantity": "1 Unit",
+    "price": "3499.99",
+    "description": "The KTM 390 Duke is a featherweight naked bike designed for urban warriors. With its powerful 373cc engine and aggressive styling, it delivers punchy performance in a nimble package. The lightweight frame and responsive handling make it perfect for city streets and twisty roads. Advanced features include ABS braking, a modern digital dash, and a comfortable saddle. Whether you're navigating city traffic or exploring mountain passes, the 390 Duke offers an exhilarating riding experience at an affordable price."
+  },
+  {
+    "id": 3,
+    "productName": "BMW R 1250 GS",
+    "image": "https://imgd.aeplcdn.com/1280x720/n/bw/models/colors/bmw-select-model-style-triple-black-1676371801077.png",
+    "from": "BMW - Germany",
+    "specs": "1254cc Engine, Adventure Ready",
+    "quantity": "1 Unit",
+    "price": "17999.99",
+    "description": "The BMW R 1250 GS is the ultimate adventure motorcycle designed for exploration and long-distance touring. The powerful 1254cc boxer engine provides excellent torque and reliability for any terrain. With its advanced suspension, comfortable seating, and innovative technology, it's built for riders who want to explore the world. Features include advanced rider aids, dynamic traction control, and onboard navigation. Perfect for adventurers seeking comfort, performance, and capability in one legendary machine."
+  },
+  {
+    "id": 4,
+    "productName": "Kawasaki Ninja ZX-10R",
+    "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT7qWtg1BKkMFrKDbNxdCRaoEcpxH91wSeZlpgz9e-yLD2fW-_OiDmRJ6yClMMmiqbUppwwPd9ReVXRaNmZxjgyrYh9Kn-D7k-mxIL3gA&s=10",
+    "from": "Kawasaki - Japan",
+    "specs": "998cc Engine, High Performance",
+    "quantity": "1 Unit",
+    "price": "29999.99",
+    "description": "The Kawasaki Ninja ZX-10R is a high-performance superbike that delivers exceptional speed and agility. With its powerful 998cc engine, it offers thrilling acceleration and precise handling. The bike features advanced aerodynamics, a lightweight frame, and cutting-edge electronics for an immersive riding experience. Whether you're on the track or open road, the ZX-10R provides unmatched performance and excitement."
+  },
+  {
+    "id": 5,
+    "productName": "Hero MotoCorp Splendor",
+    "image": "https://media.zigcdn.com/media/content/2024/May/cover_66588999e380b.jpg?tr=w-1200",
+    "from": "Hero MotoCorp - India",
+    "specs": "110cc Engine, Fuel Efficient",
+    "quantity": "1 Unit",
+    "price": "1299.99",
+    "description": "The Hero Splendor is India's most trusted commuter bike, known for its reliability and fuel efficiency. The robust 110cc engine delivers steady performance with exceptional mileage, making it perfect for daily commuting. With its lightweight frame, responsive handling, and low maintenance costs, it's ideal for riders seeking dependability. Advanced features include a comfortable ride, smooth gearbox, and impressive fuel economy. Whether navigating city streets or rural roads, the Splendor is your trusted companion for every journey."
+  }
+]
